@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Parichaya Question Paper</title>
+<style>
+*{box-sizing:border-box}
+body{
+  font-family:Arial,sans-serif;
+  background:#eee;
+  margin:0;
+  padding:15px;
+}
+.paper{
+  background:white;
+  max-width:800px;
+  margin:auto;
+  padding:35px;
+  min-height:1100px;
+  box-shadow:0 0 8px #aaa;
+}
+h1{
+  text-align:center;
+  color:#b52b20;
+  margin-bottom:5px;
+}
+.subtitle{
+  text-align:center;
+  font-weight:bold;
+  color:#333;
+  margin-bottom:25px;
+}
+.details{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:25px;
+  font-size:15px;
+}
+.section{
+  margin-top:22px;
+  page-break-inside:avoid;
+}
+.section h3{
+  color:#c0392b;
+  border-bottom:1px solid #e2a09a;
+  padding-bottom:6px;
+  margin-bottom:10px;
+  font-size:17px;
+}
+.questions{
+  color:#174b91;
+  font-size:15px;
+  line-height:1.9;
+  min-height:30px;
+  white-space:pre-wrap;
+}
+.print-btn{
+  display:block;
+  margin:20px auto;
+  padding:12px 25px;
+  background:#b52b20;
+  color:white;
+  border:0;
+  border-radius:5px;
+  font-size:16px;
+}
+@media print{
+  body{background:white;padding:0}
+  .paper{box-shadow:none;padding:20px}
+  .print-btn{display:none}
+}
+.hindi-questions{
+  color:#174b91;
+  font-size:16px;
+}
+.question-grid{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:12px 8px;
+  margin-top:12px;
+}
+.question-grid span{
+  color:#174b91;
+  white-space:nowrap;
+}
+.picture-question-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 22px;
+  margin-top: 15px;
+}
+
+.picture-question {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 85px;
+  color: #174b91;
+  font-size: 14px;
+  line-height: 1.6;
+  page-break-inside: avoid;
+}
+
+.picture-question img {
+  width: 100px;
+  height: 70px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  flex-shrink: 0;
+}
+
+@media(max-width:500px) {
+  .picture-question-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .picture-question-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.picture-question span::after {
+  content: "";
+  display: inline-block;
+  width: 110px;
+  border-bottom: 1px dotted #333;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+.picture-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px 10px;
+  margin-top: 15px;
+}
+
+.pic-item {
+  text-align: center;
+  min-width: 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.pic-item img {
+  width: 100%;
+  height: 75px;
+  object-fit: contain;
+  display: block;
+}
+
+.dash {
+  width: 85%;
+  margin: 8px auto 0;
+  border-bottom: 1px dotted #333;
+}
+
+@media print {
+  .picture-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media print {
+  .section,
+  .question-grid,
+  .picture-question-grid {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .question,
+  .match-row {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  @page {
+    size: A4;
+    margin: 8mm;
+  }
+}
+</style>
+<style>
+.pic-item{position:relative}
+.pic-number{font-weight:bold;color:#b52b20;font-size:14px;text-align:left;margin-bottom:3px}
+.match-row{grid-template-columns:1.1fr 1.1fr 75px}
+.match-row span:nth-child(2){padding-left:4px}
+@media(max-width:600px){
+  .paper{padding:16px}
+  .picture-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}
+  .opposite-grid,.number-grid,.meaning-grid,.choose-grid,.answer-grid,.translation-list{
+    grid-template-columns:1fr 1fr
+  }
+}
+
+</style></head>
+<body>
+<button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+<div class="paper">
+<h1>PARICHAYA</h1>
+<div class="subtitle">QUESTION PAPER</div>
+<div class="details">
+<span>Name: __________________</span>
+<span>Date: ______________</span>
+</div>
+<div class="section">
+<h3>Roman Letters</h3>
+<div class="questions" contenteditable="true"></div>
+</div>
+<div class="questions hindi-questions">
+<div> I. पूरा करो :—</div>
+<div class="question-grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<span>1) आ ____</span><span>2) मो ____</span><span>3) रे ____</span><span>4) क ____</span><span>5) फू ____</span><span>6) कि ____</span><span>7) पे ____</span><span>8) घ ____</span><span>9) क ____</span><span>10) गा ____</span><span>11) बै ____</span><span>12) औ ____</span><span>13) कौ ____</span><span>14) कु ____</span><span>15) जान ____</span><span>16) बि ____</span></div>
+</div>
+<div class="section picture-section">
+<h3>II. चित्र देखकर हिंदी में नाम लिखो :—</h3>
+<div class="picture-grid">
+<div class="pic-item"><div class="pic-number">1.</div><img src="q1.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">2.</div><img src="q2.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">3.</div><img src="q3.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">4.</div><img src="q4.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">5.</div><img src="q5.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">6.</div><img src="q6.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">7.</div><img src="q7.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">8.</div><img src="q8.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">9.</div><img src="q9.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">10.</div><img src="q10.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">11.</div><img src="q11.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">12.</div><img src="q12.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">13.</div><img src="q13.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">14.</div><img src="q14.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">15.</div><img src="q15.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">16.</div><img src="q16.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">17.</div><img src="q17.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">18.</div><img src="q18.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">19.</div><img src="q19.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">20.</div><img src="q20.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">21.</div><img src="q21.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">22.</div><img src="q22.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">23.</div><img src="q23.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">24.</div><img src="q24.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">25.</div><img src="q25.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">26.</div><img src="q26.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">27.</div><img src="q27.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">28.</div><img src="q28.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">29.</div><img src="q29.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">30.</div><img src="q30.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">31.</div><img src="q31.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">32.</div><img src="q32.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">33.</div><img src="q33.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">34.</div><img src="q34.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">35.</div><img src="q35.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">36.</div><img src="q36.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">37.</div><img src="q37.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">38.</div><img src="q38.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">39.</div><img src="q39.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">40.</div><img src="q40.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">41.</div><img src="q41.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">42.</div><img src="q42.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">43.</div><img src="q43.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">44.</div><img src="q44.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">45.</div><img src="q45.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">46.</div><img src="q46.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">47.</div><img src="q47.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">48.</div><img src="q48.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">49.</div><img src="q49.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">50.</div><img src="q50.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">51.</div><img src="q51.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">52.</div><img src="q52.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">53.</div><img src="q53.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">54.</div><img src="q54.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">55.</div><img src="q55.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">56.</div><img src="q56.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">57.</div><img src="q57.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">58.</div><img src="q58.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">59.</div><img src="q59.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">60.</div><img src="q60.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">61.</div><img src="q61.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">62.</div><img src="q62.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">63.</div><img src="q63.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">64.</div><img src="q64.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">65.</div><img src="q65.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">66.</div><img src="q66.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">67.</div><img src="q67.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">68.</div><img src="q68.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">69.</div><img src="q69.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">70.</div><img src="q70.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">71.</div><img src="q71.jpg"/><div class="dash"></div></div>
+<div class="pic-item"><div class="pic-number">72.</div><img src="q72.jpg"/><div class="dash"></div></div>
+</div>
+</div><div class="section">
+<h3>III. चित्र देखो और जवाब दो :—</h3>
+<div class="picture-question-grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="picture-question">
+<img alt="Question 1" src="q1.jpg"/>
+<span>1. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 2" src="q2.jpg"/>
+<span>2. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 3" src="q3.jpg"/>
+<span>3. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 4" src="q4.jpg"/>
+<span>4. हाथ में क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 5" src="q5.jpg"/>
+<span>5. मेज़ कहाँ है?</span>
+</div><div class="picture-question">
+<img alt="Question 6" src="q6.jpg"/>
+<span>6. वहाँ कितने पेड़ हैं?</span>
+</div><div class="picture-question">
+<img alt="Question 7" src="q7.jpg"/>
+<span>7. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 8" src="q8.jpg"/>
+<span>8. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 9" src="q9.jpg"/>
+<span>9. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 10" src="q10.jpg"/>
+<span>10. यह क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 11" src="q11.jpg"/>
+<span>11. लड़के मैदान में क्या करते हैं?</span>
+</div><div class="picture-question">
+<img alt="Question 12" src="q12.jpg"/>
+<span>12. घोड़ा क्या खींचता है?</span>
+</div><div class="picture-question">
+<img alt="Question 13" src="q13.jpg"/>
+<span>13. ये क्या करती हैं?</span>
+</div><div class="picture-question">
+<img alt="Question 14" src="q14.jpg"/>
+<span>14. गाय हमें क्या देती है?</span>
+</div><div class="picture-question">
+<img alt="Question 15" src="q15.jpg"/>
+<span>15. नौकर क्या लाता है?</span>
+</div><div class="picture-question">
+<img alt="Question 16" src="q16.jpg"/>
+<span>16. स्कूल के सामने क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 17" src="q17.jpg"/>
+<span>17. तुम कैसे गाँव जाओगे?</span>
+</div><div class="picture-question">
+<img alt="Question 18" src="q18.jpg"/>
+<span>18. माँ बच्चों के लिए क्या लाती है?</span>
+</div><div class="picture-question">
+<img alt="Question 19" src="q19.jpg"/>
+<span>19. थाली में क्या है?</span>
+</div><div class="picture-question">
+<img alt="Question 20" src="q20.jpg"/>
+<span>20. पिताजी दफ्तर कैसे जाते हैं?</span>
+</div><div class="picture-question">
+<img alt="Question 21" src="q21.jpg"/>
+<span>21. तुम किससे सुनते हो?</span>
+</div><div class="picture-question">
+<img alt="Question 22" src="q22.jpg"/>
+<span>22. तुम किससे लिखते हो?</span>
+</div></div>
+</div><div class="section">
+<h3>IV. विलोम शब्द लिखो :—</h3>
+<div class="opposite-grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>1) बड़ा × <span></span></div><div>2) मीठा × <span></span></div><div>3) लंबा × <span></span></div><div>4) दोस्त × <span></span></div><div>5) पतला × <span></span></div><div>6) गाँव × <span></span></div><div>7) सुंदर × <span></span></div><div>8) गरम × <span></span></div><div>9) बाहर × <span></span></div><div>10) आओ × <span></span></div><div>11) बंद × <span></span></div><div>12) दो × <span></span></div><div>13) कल × <span></span></div><div>14) शाम को × <span></span></div><div>15) हाँ × <span></span></div><div>16) रोज × <span></span></div><div>17) के सामने × <span></span></div><div>18) बैठ × <span></span></div><div>19) बहुत × <span></span></div><div>20) वहाँ × <span></span></div></div>
+</div><div class="section">
+<h3>V. अक्षरों में लिखो :—</h3>
+<div class="number-grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>1. 1 <span></span></div><div>2. 2 <span></span></div><div>3. 3 <span></span></div><div>4. 4 <span></span></div><div>5. 5 <span></span></div><div>6. 6 <span></span></div><div>7. 7 <span></span></div><div>8. 8 <span></span></div><div>9. 9 <span></span></div><div>10. 10 <span></span></div><div>11. 11 <span></span></div><div>12. 12 <span></span></div><div>13. 13 <span></span></div><div>14. 14 <span></span></div><div>15. 15 <span></span></div><div>16. 16 <span></span></div><div>17. 17 <span></span></div><div>18. 18 <span></span></div><div>19. 19 <span></span></div><div>20. 20 <span></span></div></div>
+</div><div class="section">
+<h3>VI. तमिल या अंग्रेजी में अर्थ लिखो :—</h3>
+<div class="meaning-grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>1) किताब <span></span></div><div>2) मेज़ <span></span></div><div>3) कलम <span></span></div><div>4) क्या <span></span></div><div>5) जमीन <span></span></div><div>6) हाथ <span></span></div><div>7) गाय <span></span></div><div>8) बैल <span></span></div><div>9) पेड़ <span></span></div><div>10) पालतू जानवर <span></span></div><div>11) छात्र <span></span></div><div>12) छात्रा <span></span></div><div>13) बिल्ली <span></span></div><div>14) दोनों <span></span></div><div>15) पौधा <span></span></div><div>16) गाँव <span></span></div><div>17) आम का पेड़ <span></span></div><div>18) सुंदर <span></span></div><div>19) बाग <span></span></div><div>20) अध्यापक <span></span></div><div>21) सोमवार <span></span></div><div>22) दिन <span></span></div><div>23) कवयित्री <span></span></div><div>24) हाँ <span></span></div><div>25) थैली <span></span></div><div>26) छुट्टी <span></span></div><div>27) सेहत <span></span></div><div>28) हड़ताल <span></span></div><div>29) दुकान <span></span></div><div>30) गाना <span></span></div><div>31) खींचना <span></span></div><div>32) डाक-घर <span></span></div><div>33) मदद <span></span></div><div>34) नौकर <span></span></div><div>35) चिड़ियाघर <span></span></div><div>36) शेर <span></span></div><div>37) हाथी <span></span></div><div>38) बाघ <span></span></div><div>39) हिरण <span></span></div><div>40) मोर <span></span></div><div>41) तोता <span></span></div><div>42) गौरैया <span></span></div><div>43) शादी <span></span></div><div>44) रवाना होना <span></span></div><div>45) तालाब <span></span></div><div>46) जुलूस <span></span></div><div>47) वर्ग <span></span></div><div>48) नदी <span></span></div><div>49) दफ्तर <span></span></div><div>50) आँख <span></span></div><div>51) कान <span></span></div><div>52) सेब <span></span></div><div>53) पसंद <span></span></div><div>54) घर <span></span></div><div>55) मकान <span></span></div><div>56) सभा <span></span></div><div>57) भाषण <span></span></div><div>58) खिलौना <span></span></div><div>59) सुबह <span></span></div><div>60) भिंडी <span></span></div><div>61) बैंगन <span></span></div></div>
+</div><div class="section">
+<h3>VII. सही शब्द चुनकर वाक्य पूरा करो :—</h3>
+<div class="choose-grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>1. मेज़ जमीन <span class="blank"></span> है। <span class="options">(पर, में)</span></div><div>2. मैदान <span class="blank"></span> एक गाय है। <span class="options">(पर, में)</span></div><div>3. यहाँ <span class="blank"></span> पेड़ हैं। <span class="options">(चार, एक)</span></div><div>4. मैदान में गाय <span class="blank"></span> बैल हैं। <span class="options">(भी, और)</span></div><div>5. मैदान में एक बैल <span class="blank"></span> है। <span class="options">(और, भी)</span></div><div>6. वे लड़के <span class="blank"></span>। <span class="options">(है, हैं)</span></div><div>7. ये <span class="blank"></span> हैं? <span class="options">(कुत्ता, कौन)</span></div><div>8. मैं अध्यापक <span class="blank"></span>। <span class="options">(है, हूँ)</span></div><div>9. ये गोपाल <span class="blank"></span> अध्यापक हैं। <span class="options">(के, का)</span></div><div>10. गाय <span class="blank"></span> दूध मीठा और पतला होता है। <span class="options">(की, का)</span></div><div>11. रमेश गोपाल का <span class="blank"></span> भाई है। <span class="options">(छोटी, बड़ा)</span></div><div>12. तोते का शरीर <span class="blank"></span> होता है। <span class="options">(लाल, हरा)</span></div><div>13. <span class="blank"></span> नाम गोपाल है। <span class="options">(मेरा, मेरी)</span></div><div>14. यह <span class="blank"></span> किताब है? <span class="options">(किसकी, उसका)</span></div><div>15. <span class="blank"></span> नाम परिमला है। <span class="options">(उसकी, उसका)</span></div><div>16. यह भारत <span class="blank"></span> मान-चित्र है। <span class="options">(का, की)</span></div><div>17. <span class="blank"></span> नाम ललिता है। <span class="options">(मेरा, मेरी)</span></div><div>18. तुम चिप्स मत <span class="blank"></span>। <span class="options">(खाओ, पिओ)</span></div><div>19. चिप्स सेहत के लिए <span class="blank"></span>। <span class="options">(अच्छा है, अच्छा नहीं है)</span></div><div>20. आप मुझे हिन्दी <span class="blank"></span>। <span class="options">(पढ़िए, सिखाइए)</span></div><div>21. तुम थैली लो और दुकान <span class="blank"></span>। <span class="options">(जाओ, जाइए)</span></div><div>22. आप गरम दूध <span class="blank"></span>। <span class="options">(पिओ, पीजिए)</span></div><div>23. नौकर तरकारी <span class="blank"></span>। <span class="options">(लाता है।, लाते है।)</span></div><div>24. मैं वीणा बजाना भी <span class="blank"></span>। <span class="options">(सीखता है।, सीखती हूँ।)</span></div><div>25. घोड़ा गाड़ी <span class="blank"></span>। <span class="options">(खींचता है।, खींचती है।)</span></div><div>26. गाय हमें दूध <span class="blank"></span>। <span class="options">(देती है।, देता है।)</span></div><div>27. हम मैदान में <span class="blank"></span>। <span class="options">(खेलते हो।, खेलते हैं।)</span></div><div>28. आप चाय लेंगे <span class="blank"></span> कॉफी? <span class="options">(लोगे, लेंगे)</span></div><div>29. यह रेलगाड़ी कब रवाना <span class="blank"></span>? <span class="options">(होगी, होंगे)</span></div><div>30. मैं तुम्हारे साथ कब <span class="blank"></span>? <span class="options">(लिखेगा, लिखूँगा)</span></div><div>31. माला, कल तुम क्या <span class="blank"></span>? <span class="options">(करोगे, करोगी)</span></div><div>32. मेरे साथ मेरे माता-पिता भी <span class="blank"></span>। <span class="options">(आएँगे, आएगा)</span></div><div>33. स्कूल <span class="blank"></span> एक छोटा तालाब है। <span class="options">(की ओर, के सामने)</span></div><div>34. जुलूस में एक <span class="blank"></span> एक चलते हैं। <span class="options">(के आगे, के सामने)</span></div><div>35. वर्ग में छात्र अध्यापक <span class="blank"></span> बैठते हैं। <span class="options">(के आगे, के सामने)</span></div><div>36. नदी समुद्र <span class="blank"></span> बहती है। <span class="options">(के पीछे, की ओर)</span></div><div>37. मैं माँ <span class="blank"></span> बैठूँगा। <span class="options">(की ओर, के पास)</span></div><div>38. वे रोज बस <span class="blank"></span> दफ्तर जाते हैं। <span class="options">(से, में)</span></div><div>39. हम आँखों <span class="blank"></span> देखते हैं। <span class="options">(से, में)</span></div><div>40. यह सेब <span class="blank"></span> है? <span class="options">(किसके लिए, किसको)</span></div><div>41. अध्यापकजी, आपको चाय पसंद है <span class="blank"></span> कॉफी? <span class="options">(और, या)</span></div></div>
+</div><div class="section">
+<h3>VIII. कविता पूरी करो :—</h3>
+<div class="poem-question">
+<h4>1. रेल गाड़ी</h4>
+<div class="poem-line">छुप-छुप ................................</div>
+<div class="poem-line">........................................</div>
+<div class="poem-line">........................................</div>
+<div class="poem-line">................................ है?</div>
+</div>
+<div class="poem-question">
+<h4>2. मोर</h4>
+<div class="poem-line">ये ......................................</div>
+<div class="poem-line">........................................</div>
+<div class="poem-line">........................................</div>
+<div class="poem-line">................................ देखो।</div>
+</div>
+<div class="poem-question">
+<h4>3. ऊँट</h4>
+<div class="poem-line">ऊँट ......................................</div>
+<div class="poem-line">........................................</div>
+<div class="poem-line">........................................</div>
+<div class="poem-line">................................ चला।</div>
+</div>
+</div><div class="section">
+<h3>IX. जोड़ो :—</h3>
+<div class="match-grid">
+<div class="match-row">
+<span>1. मैं पाठ लिखी</span>
+<span>8. बड़ा है।</span>
+<span>1. <i></i></span>
+</div>
+<div class="match-row">
+<span>2. मेरी बहन टी.वी.</span>
+<span>15. आम के पेड़ और फूल के पौधे हैं।</span>
+<span>2. <i></i></span>
+</div>
+<div class="match-row">
+<span>3. यह किसकी</span>
+<span>3. धो रहा था।</span>
+<span>3. <i></i></span>
+</div>
+<div class="match-row">
+<span>4. भारत</span>
+<span>19. के सामने बैठते हैं।</span>
+<span>4. <i></i></span>
+</div>
+<div class="match-row">
+<span>5. यह स्कूल</span>
+<span>6. किताब है?</span>
+<span>5. <i></i></span>
+</div>
+<div class="match-row">
+<span>6. बाग में</span>
+<span>12. का जुलूस है।</span>
+<span>6. <i></i></span>
+</div>
+<div class="match-row">
+<span>7. उसका घर</span>
+<span>1. पी रही है।</span>
+<span>7. <i></i></span>
+</div>
+<div class="match-row">
+<span>8. नदी समुद्र</span>
+<span>17. देख रही थी।</span>
+<span>8. <i></i></span>
+</div>
+<div class="match-row">
+<span>9. हम बस से</span>
+<span>10. बोलते हैं।</span>
+<span>9. <i></i></span>
+</div>
+<div class="match-row">
+<span>10. यह गांधी-जयंती</span>
+<span>4. एक साँप है।</span>
+<span>10. <i></i></span>
+</div>
+<div class="match-row">
+<span>11. वर्ग में छात्र अध्यापक</span>
+<span>20. का बाग है।</span>
+<span>11. <i></i></span>
+</div>
+<div class="match-row">
+<span>12. लता तुम उनके लिए</span>
+<span>7. मत मारो।</span>
+<span>12. <i></i></span>
+</div>
+<div class="match-row">
+<span>13. राम भरत</span>
+<span>14. से बड़ा है।</span>
+<span>13. <i></i></span>
+</div>
+<div class="match-row">
+<span>14. वहाँ देखो पानी में</span>
+<span>2. रहा हूँ।</span>
+<span>14. <i></i></span>
+</div>
+<div class="match-row">
+<span>15. माँ, आप क्यों मुझे</span>
+<span>18. की ओर बहती है।</span>
+<span>15. <i></i></span>
+</div>
+<div class="match-row">
+<span>16. हम मुँह से</span>
+<span>9. बहुत विशाल देश है।</span>
+<span>16. <i></i></span>
+</div>
+<div class="match-row">
+<span>17. तुम गाय को कभी</span>
+<span>13. बुलाती हैं?</span>
+<span>17. <i></i></span>
+</div>
+<div class="match-row">
+<span>18. धोबी कपड़ा</span>
+<span>5. गाँव जाएंगे।</span>
+<span>18. <i></i></span>
+</div>
+<div class="match-row">
+<span>19. कुत्ता रोटी</span>
+<span>16. गरम दूध लाओ।</span>
+<span>19. <i></i></span>
+</div>
+<div class="match-row">
+<span>20. बिल्ली दूध</span>
+<span>11. खा रहा है।</span>
+<span>20. <i></i></span>
+</div>
+</div>
+</div><div class="section">
+<h3>X. खाली जगह भरो :—</h3>
+<div class="fill-grid">
+<div>1. वह <span></span> है।</div>
+<div>2. वह <span></span> है?</div>
+<div>3. <span></span> कलम है।</div>
+<div>4. यह मेज़ <span></span>।</div>
+<div>5. वह किताब <span></span>।</div>
+</div>
+</div><div class="section">
+<h3>XI. जवाब दो :—</h3>
+<div class="answer-grid">
+<div class="answer-item">
+<div>1) गोपाल के पिताजी का नाम क्या है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>2) विमला की बड़ी बहन कौन है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>3) लीला किसकी सहेली है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>4) बंदर की पूँछ कैसी है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>5) तोते का शरीर कैसा है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>6) क्या महादेवी एक कवयित्री हैं?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>7) क्या राजू एक डॉक्टर हैं?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>8) क्या यह हिन्दी किताब है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>9) क्या आज सोमवार है?</div>
+<div class="answer-line"></div>
+</div>
+<div class="answer-item">
+<div>10) क्या मेज़ पर घड़ी है?</div>
+<div class="answer-line"></div>
+</div>
+</div>
+</div><div class="section">
+<h3>XII. तमिल या अंग्रेजी में अनुवाद करो :—</h3>
+<div class="translation-list">
+<div class="translation-item">
+<div>1) मैं दूध पिऊँगा।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>2) यह रेलगाड़ी कब रवाना होगी?</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>3) मैं कल दोस्तों के साथ खेलूँगा।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>4) मैं अपनी सहेली के घर जाऊँगी।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>5) तुम वहाँ क्या-क्या देखोगे?</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>6) नदियाँ समुद्र की ओर बहती हैं।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>7) यह गांधी-जयंती का जुलूस है।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>8) लता, तुम उनके लिए दूध और फल लाओ।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>9) मैं आज गाँव जाऊँगा।</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>10) स्कूल के सामने एक मंदिर है।</div>
+<div class="translation-dash"></div>
+</div>
+</div>
+</div><div class="section">
+<h3>XIII. हिन्दी में अनुवाद करो :—</h3>
+<div class="translation-list">
+<div class="translation-item">
+<div>1. இது கிளி।</div>
+<div>This is a Parrot.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>2. குரங்கின் வால் நீளமானது।</div>
+<div>Monkey's tail is long.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>3. பசுவின் பால் இனிப்பாக இருக்கிறது।</div>
+<div>Cow's milk is sweet.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>4. உன்னுடைய பெயர் என்ன?</div>
+<div>What is your name?</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>5. இது என்னுடைய புத்தகம்।</div>
+<div>This is my Book.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>6. இவளுடைய பெயர் பரிமளா।</div>
+<div>Her name is Parimala.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>7. நீ சிப்ஸ் சாப்பிடாதே।</div>
+<div>Don't eat chips.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>8. நீங்கள் சூடான பால் குடியுங்கள்।</div>
+<div>Please, you drink hot milk.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>9. இன்று நீ வெளியே போகாதே।</div>
+<div>Today you don't go outside.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>10. நீங்கள் எனக்கு ஒரு பேனா கொடுங்கள்।</div>
+<div>Please, you give me a pen.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>11. நீ இப்பொழுது ஓய்வெடு।</div>
+<div>Now you take rest.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>12. நீ எப்பொழுது விளையாடுகிறாய்?</div>
+<div>When do you play?</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>13. பசு என்ன கொடுக்கிறது?</div>
+<div>What does the cow give?</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>14. நான் பாடல் கற்றுக் கொள்கிறேன்.</div>
+<div>I learn singing.</div>
+<div class="translation-dash"></div>
+</div>
+<div class="translation-item">
+<div>15. என்னுடைய பெயர் கலாம்.</div>
+<div>My name is Kalam.</div>
+<div class="translation-dash"></div>
+</div>
+</div>
+</div></div>
+<!-- II. Picture Dash - 72 Questions -->
+
+<!-- III. चित्र देखो और जवाब दो -->
+
+<!-- IV. विलोम शब्द लिखो -->
+
+<style>
+.opposite-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 25px;
+  row-gap: 13px;
+  margin: 15px 8px;
+  color: #174b91;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.opposite-grid div {
+  white-space: nowrap;
+}
+
+.opposite-grid span {
+  display: inline-block;
+  width: 90px;
+  border-bottom: 1px dotted #333;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+
+@media print {
+  .opposite-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+</style>
+<!-- V. अक्षरों में लिखो -->
+
+<style>
+  .number-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 25px;
+    margin: 15px 8px;
+    color: #174b91;
+    font-size: 16px;
+  }
+  
+  .number-grid div {
+    white-space: nowrap;
+  }
+  
+  .number-grid span {
+    display: inline-block;
+    width: 110px;
+    border-bottom: 1px dotted #333;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  
+  @media print {
+    .number-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
+<!-- VI. तमिल या अंग्रेजी में अर्थ लिखो -->
+
+<style>
+.meaning-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 22px;
+  row-gap: 12px;
+  margin: 15px 5px;
+  color: #174b91;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.meaning-grid div {
+  white-space: nowrap;
+}
+
+.meaning-grid span {
+  display: inline-block;
+  width: 85px;
+  border-bottom: 1px dotted #333;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+@media print {
+  .meaning-grid {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 9px;
+  }
+}
+</style>
+<!-- VII. सही शब्द चुनकर वाक्य पूरा करो -->
+
+<style>
+  .choose-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 22px;
+    row-gap: 13px;
+    margin: 15px 5px;
+    color: #174b91;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  
+  .choose-grid div {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  
+  .choose-grid .blank {
+    display: inline-block;
+    width: 45px;
+    border-bottom: 1px dotted #333;
+    vertical-align: middle;
+  }
+  
+  .choose-grid .options {
+    color: #174b91;
+    font-size: 12px;
+    white-space: normal;
+  }
+  
+  @media print {
+    .choose-grid {
+      grid-template-columns: 1fr 1fr;
+      column-gap: 15px;
+      row-gap: 10px;
+    }
+  }
+</style>
+<!-- VIII. कविता -->
+
+<style>
+.poem-question {
+  margin: 18px 10px 25px;
+  page-break-inside: avoid;
+}
+
+.poem-question h4 {
+  color: #174b91;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.poem-line {
+  color: #174b91;
+  font-size: 15px;
+  line-height: 2;
+  white-space: nowrap;
+}
+
+</style>
+<!-- IX. जोड़ो -->
+
+<style>
+.match-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 15px 5px;
+}
+
+.match-row {
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr 75px;
+  align-items: center;
+  gap: 8px;
+  color: #174b91;
+  font-size: 13px;
+  line-height: 1.6;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.match-row i {
+  display: inline-block;
+  width: 48px;
+  border-bottom: 1px dotted #333;
+  vertical-align: middle;
+}
+
+@media print {
+  .match-row {
+    font-size: 12px;
+    gap: 5px;
+  }
+}
+</style>
+<!-- X. खाली जगह भरो -->
+
+<style>
+  .fill-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin: 18px 12px;
+    color: #174b91;
+    font-size: 16px;
+  }
+  
+  .fill-grid span {
+    display: inline-block;
+    width: 130px;
+    border-bottom: 1px dotted #333;
+    vertical-align: middle;
+  }
+  
+  @media print {
+    .fill-grid {
+      gap: 18px;
+    }
+  }
+</style>
+<!-- XI. जवाब दो -->
+
+<style>
+.answer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 22px;
+  margin: 15px 8px;
+}
+
+.answer-item {
+  color: #174b91;
+  font-size: 14px;
+  line-height: 1.8;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.answer-line {
+  width: 100%;
+  height: 22px;
+  border-bottom: 1px dotted #333;
+}
+
+@media print {
+  .answer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+}
+</style>
+<!-- XII. तमिल या अंग्रेजी में अनुवाद करो -->
+
+<style>
+.translation-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 22px;
+  margin: 15px 8px;
+}
+
+.translation-item {
+  color: #174b91;
+  font-size: 14px;
+  line-height: 1.8;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.translation-dash {
+  height: 28px;
+  border-bottom: 1px dotted #333;
+  margin-top: 5px;
+}
+
+@media print {
+  .translation-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+</style>
+<style>
+  .translation-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 22px;
+    margin: 15px 8px;
+  }
+  
+  .translation-item {
+    color: #174b91;
+    font-size: 14px;
+    line-height: 1.8;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  
+  .translation-dash {
+    height: 28px;
+    border-bottom: 1px dotted #333;
+    margin-top: 5px;
+  }
+  
+  @media print {
+    .translation-list {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
